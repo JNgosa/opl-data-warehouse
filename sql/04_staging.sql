@@ -5,6 +5,7 @@ Changes : - Text columns converted to proper data types (DECIMAL, DATE, TINYINT)
           - Leading/trailing spaces removed
           - Column names converted to snake_case
           - Yes/blank flags converted to 1/0
+          - Weight classes wirtten as "-74" standerdised to "74"
 Source  : opl_raw.openipf
 */
 
@@ -97,7 +98,7 @@ SELECT
     NULLIF(TRIM(BirthYearClass), ''),
     NULLIF(TRIM(Division), ''),
     CAST(NULLIF(TRIM(BodyweightKg), '') AS DECIMAL(6,2)),
-    NULLIF(TRIM(WeightClassKg), ''),
+	NULLIF(TRIM(LEADING '-' FROM TRIM(WeightClassKg)), ''),      -- "-74" (IPF notation for "up to 74") -> "74",
 
     CAST(NULLIF(TRIM(Squat1Kg), '') AS DECIMAL(6,2)),
     CAST(NULLIF(TRIM(Squat2Kg), '') AS DECIMAL(6,2)),
