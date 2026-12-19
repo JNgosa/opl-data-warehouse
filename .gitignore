@@ -6,8 +6,9 @@ data/
 # Credentials
 .env
 
-# Power BI temp files
+# Power BI temp files, or massive files
 *.pbix.bak
+*.pbix
 ~$*
 
 # OS / editor
