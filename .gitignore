@@ -15,3 +15,6 @@ data/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# excel files
+*.xlsx
