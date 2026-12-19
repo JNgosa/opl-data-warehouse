@@ -1,5 +1,4 @@
 /*
-03_load_raw.sql
 Purpose : Load the OpenIPF CSV into opl_raw.openipf, unchanged.
 Run     : In MySQL Workbench (needs OPT_LOCAL_INFILE=1 on the connection).
           Safe to re-run: the table is emptied first.

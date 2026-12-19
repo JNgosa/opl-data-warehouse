@@ -1,5 +1,4 @@
 /*
-02_raw_tables.sql
 Purpose : Create the raw table that holds the OpenIPF CSV exactly as downloaded.
 Rules   : Every CSV column is stored as VARCHAR (text), so the load never fails on bad values. Proper data types are applied later in opl_staging.
 Extras  : raw_id, source_file and loaded_at are added for tracking. They are not in the CSV.

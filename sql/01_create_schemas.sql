@@ -1,4 +1,4 @@
-/*01_create_schemas.sql
+/*
 Purpose :   Create the layers of the OpenIPF data warehouse.
 Layers  :   raw          -> exact copy of the source CSV, no changes
             staging      -> cleaned, typed and standardised data
